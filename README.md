@@ -151,3 +151,11 @@ Pull Requests מתקבלים בברכה!
 ---
 
 Made with ❤️ for IT professionals
+
+
+<!-- REPO_STATS_START -->
+### 📊 Repository Status
+| Stars | Forks | Watchers | Views |
+| :---: | :---: | :---: | :---: |
+| 0 | 0 | 0 | 3 |
+<!-- REPO_STATS_END -->
