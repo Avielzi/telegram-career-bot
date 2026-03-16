@@ -1,3 +1,88 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Robot.png" alt="🤖" width="100" height="100" />
+
+# 🚀 IT Career Analysis Telegram Bot
+
+### **AI-Powered Career Growth • Skill Gap Analysis • Learning Recommendations**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
+[![Telegram](https://img.shields.io/badge/Telegram-Bot-0088cc?style=for-the-badge&logo=telegram)](https://t.me/BotFather)
+[![Stars](https://img.shields.io/github/stars/Avielzi/telegram-career-bot?style=for-the-badge&color=yellow)](https://github.com/Avielzi/telegram-career-bot/stargazers)
+
+**An advanced Telegram bot designed for IT professionals (Senior level) to analyze their career path, identify skill gaps, and receive curated learning resources.**
+
+[Features](#-features) • [Installation](#-installation--deployment) • [Quick Start](#-quick-start) • [Support](#-show-your-support)
+&nbsp;|&nbsp;
+[🇮🇱 עברית](#-עברית-hebrew)
+
+---
+
+</div>
+
+## 🌟 Features
+
+- **👤 Personal Profile Management**: Securely store and manage your skills, experience, and certifications.
+- **🔍 Job Analysis**: Automatically compare job descriptions against your professional profile.
+- **🎯 Gap Identification**: Pinpoint exactly which skills you're missing for your target roles.
+- **📚 Learning Recommendations**: Get high-quality, ranked learning resources (A/B/C) to bridge your gaps.
+- **🇮🇱 Hebrew First**: Fully localized content in Hebrew with technical terms in English.
+- **🖱️ Interactive Interface**: User-friendly experience with custom keyboards and menus.
+
+---
+
+## 🚀 Installation & Deployment
+
+### Prerequisites
+- **Python 3.9+**
+- **Telegram Account** (to create your bot via @BotFather)
+- **(Optional) Anthropic API Key**: For advanced AI analysis using Claude.
+
+### Deployment to Render.com
+
+1. **Fork this repository** to your GitHub account.
+2. **Create a Telegram Bot**:
+   - Message [@BotFather](https://t.me/BotFather) on Telegram.
+   - Use `/newbot` and follow the instructions.
+   - Save your **API TOKEN**.
+3. **Connect to Render**:
+   - Create a new **Web Service** on Render.com.
+   - Connect your forked repository.
+   - Add your `TELEGRAM_TOKEN` and `ANTHROPIC_API_KEY` to the **Environment Variables**.
+
+---
+
+## ⭐ Show Your Support
+
+If this bot helps you advance your IT career, please consider giving us a star! Your support helps us keep the project updated with the latest industry trends. 🌟
+
+[![Star on GitHub](https://img.shields.io/github/stars/Avielzi/telegram-career-bot?style=social)](https://github.com/Avielzi/telegram-career-bot/stargazers)
+
+---
+
+<div align="center">
+
+Developed with ❤️ for the IT Community by **[Aviel.AI](https://aviel.ai)** · Israel 🇮🇱
+
+</div>
+
+---
+
+# 🇮🇱 עברית (Hebrew)
+
+# 🤖 IT Career Analysis Telegram Bot
+
+בוט טלגרם מתקדם לניתוח קריירה בתחום ה-IT, מיועד לאנשי מקצוע ברמה Senior.
+
+## 🎯 תכונות
+
+- **ניהול פרופיל אישי** - שמירת המיומנויות, הניסיון וההסמכות שלך
+- **ניתוח משרות** - השוואה אוטומטית מול הפרופיל שלך
+- **זיהוי פערים** - איתור מדויק של מיומנויות חסרות
+- **המלצות למידה** - משאבים איכותיים מדורגים (A/B/C)
+- **העדפה לעברית** - כל התוכן בעברית, מונחים טכניים באנגלית
+- **ממשק אינטראקטיבי** - כפתורים ותפריטים נוחים
 # 🤖 IT Career Analysis Telegram Bot
 
 בוט טלגרם מתקדם לניתוח קריירה בתחום ה-IT, מיועד לאנשי מקצוע ברמה Senior.
